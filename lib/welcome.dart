@@ -6,7 +6,7 @@ class WelcomeMessage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final docRef = FirebaseF.instance
+    final docRef = FirebaseFirestore.instance
         .collection('config')
         .doc('welcome');
 
